@@ -1,0 +1,11 @@
+alter table players add column if not exists user_id uuid default auth.uid() references auth.users on delete cascade;
+alter table players add column if not exists player_key text;
+update players set player_key=foot where player_key is null;
+update players set user_id=(select id from auth.users order by created_at limit 1) where user_id is null;
+alter table players enable row level security;
+drop policy if exists own on players;
+create policy own on players for all using(auth.uid()=user_id) with check(auth.uid()=user_id);
+create table if not exists plans(id uuid primary key default gen_random_uuid(),user_id uuid not null unique default auth.uid() references auth.users on delete cascade,name text,data jsonb not null,updated_at timestamptz not null default now());
+alter table plans enable row level security;
+drop policy if exists own on plans;
+create policy own on plans for all using(auth.uid()=user_id) with check(auth.uid()=user_id);
