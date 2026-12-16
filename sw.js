@@ -1,0 +1,11 @@
+const C='mu-v12',CDN='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js';
+const F=['./','index.html','app.js','style.css','config.js','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png','kit-home.png','kit-away.png','kit-third.png','kit-gk.png',CDN];
+// each file is cached on its own, so one failed download can no longer stop the whole install
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>Promise.all(F.map(u=>c.add(u).catch(()=>{})))))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
+const keep=(r,x)=>{if(x.ok||x.type=='opaque'){const y=x.clone();caches.open(C).then(c=>c.put(r,y))}return x};
+// network first, but give up after 4s so a weak connection falls back to the saved copy
+const net=r=>Promise.race([fetch(r),new Promise((_,no)=>setTimeout(no,4000))]);
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!='GET')return;
+if(u.origin==location.origin)e.respondWith(net(r).then(x=>keep(r,x)).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('index.html'))));
+else if(['cdn.jsdelivr.net','fonts.googleapis.com','fonts.gstatic.com'].includes(u.host))e.respondWith(caches.match(r).then(m=>m||fetch(r).then(x=>keep(r,x))))});
