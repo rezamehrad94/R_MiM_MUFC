@@ -1,48 +1,15 @@
 {
  "packs": [
-  {
-   "id": "2026-27",
-   "name": "2026/27"
-  },
-  {
-   "id": "rm-kit",
-   "name": "Rm Kit"
-  },
-  {
-   "id": "2020-21",
-   "name": "2020/21"
-  },
-  {
-   "id": "2017-18",
-   "name": "2017/18"
-  },
-  {
-   "id": "2007-08",
-   "name": "2007/08"
-  },
-  {
-   "id": "new-kits",
-   "name": "New Kits"
-  },
-  {
-   "id": "new-kit",
-   "name": "new kit"
-  },
-  {
-   "id": "aig-2008",
-   "name": "2008/09 AIG"
-  },
-  {
-   "id": "aig-2008-b",
-   "name": "2008/09 AIG B"
-  },
-  {
-   "id": "vodafone",
-   "name": "Vodafone"
-  },
-  {
-   "id": "vodafone-b",
-   "name": "Vodafone B"
-  }
+  {"id": "2026-27", "name": "2026/27"},
+  {"id": "rm-kit", "name": "Rm Kit"},
+  {"id": "2020-21", "name": "2020/21"},
+  {"id": "2017-18", "name": "2017/18"},
+  {"id": "2007-08", "name": "2007/08"},
+  {"id": "new-kits", "name": "New Kits"},
+  {"id": "new-kit", "name": "new kit"},
+  {"id": "aig-2008", "name": "2008/09 AIG"},
+  {"id": "aig-2008-b", "name": "2008/09 AIG B"},
+  {"id": "vodafone", "name": "Vodafone"},
+  {"id": "vodafone-b", "name": "Vodafone B"}
  ]
 }
