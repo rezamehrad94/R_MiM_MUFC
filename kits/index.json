@@ -35,6 +35,10 @@
   {
    "id": "vodafone-b",
    "name": "Vodafone B"
+   },
+  {
+   "id": "chevrolet",
+   "name": "chevrolet"
   }
  ]
 }
