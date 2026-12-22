@@ -40,8 +40,8 @@
    "id": "sharp",
    "name": "Sharp"
   }
-    {"id": "new20-21", "name": "New20/21"},
-   {"id": "fan-dark", "name": "Fan-Dark"},
+  {"id": "new20-21", "name": "New20-21"},
+  {"id": "fan-dark", "name": "Fan-Dark"},
   {"id": "fan-light", "name": "Fan-Light"},
 ]
 }
