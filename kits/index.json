@@ -39,6 +39,10 @@
   {
    "id": "chevrolet",
    "name": "Chevrolet"
+  },
+  {
+   "id": "sharp",
+   "name": "Sharp"
   }
  ]
 }
