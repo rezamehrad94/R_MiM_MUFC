@@ -1,64 +1,20 @@
 {
  "packs": [
-  {
-   "id": "2026-27",
-   "name": "2026/27"
-  },
-  {
-   "id": "rm-kit",
-   "name": "Rm Kit"
-  },
-  {
-   "id": "2020-21",
-   "name": "2020/21"
-  },
-  {
-   "id": "2017-18",
-   "name": "2017/18"
-  },
-  {
-   "id": "aig-2008",
-   "name": "2008/09 AIG"
-  },
-  {
-   "id": "aig-2008-b",
-   "name": "2008/09 AIG B"
-  },
-  {
-   "id": "vodafone",
-   "name": "Vodafone"
-  },
-  {
-   "id": "vodafone-b",
-   "name": "Vodafone B"
-  },
-  {
-   "id": "chevrolet",
-   "name": "Chevrolet"
-  },
-  {
-   "id": "sharp",
-   "name": "Sharp"
-  },
-  {
-   "id": "new20-21",
-   "name": "New20-21"
-  },
-  {
-   "id": "fan-dark",
-   "name": "Fan-Dark"
-  },
-  {
-   "id": "fan-light",
-   "name": "Fan-Light"
-  },
-  {
-   "id": "aig-2009-10",
-   "name": "Aig 2009 10"
-  },
-  {
-   "id": "fan-chevrolet",
-   "name": "Fan Chevrolet"
-  }
+  {"id": "2026-27", "name": "2026/27"},
+  {"id": "2007-08", "name": "2007/08"},
+  {"id": "rm-kit", "name": "Rm Kit"},
+  {"id": "2020-21", "name": "2020/21"},
+  {"id": "2017-18", "name": "2017/18"},
+  {"id": "aig-2008", "name": "2008/09 AIG"},
+  {"id": "aig-2008-b", "name": "2008/09 AIG B"},
+  {"id": "vodafone", "name": "Vodafone"},
+  {"id": "vodafone-b", "name": "Vodafone B"},
+  {"id": "chevrolet", "name": "Chevrolet"},
+  {"id": "sharp", "name": "Sharp"},
+  {"id": "new20-21", "name": "New20-21"},
+  {"id": "fan-dark", "name": "Fan-Dark"},
+  {"id": "fan-light", "name": "Fan-Light"},
+  {"id": "fan-chevrolet", "name": "Fan-Chevrolet"},
+  {"id": "aig-2009-10", "name": "AIG-2009/10"}
  ]
 }
