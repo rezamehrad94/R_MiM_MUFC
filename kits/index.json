@@ -67,6 +67,10 @@
   {
    "id": "kit1",
    "name": "Kit1"
+  },
+  {
+   "id": "kit2",
+   "name": "Kit2"
   }
  ]
 }
