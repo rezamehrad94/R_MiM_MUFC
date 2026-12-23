@@ -1,0 +1,27 @@
+name: Update kit list
+on:
+  push:
+    paths:
+      - 'kits/**'
+      - '!kits/index.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kits-index
+  cancel-in-progress: true
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet --break-system-packages pillow || true
+      - run: python3 tools/make-index.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A kits
+          if git diff --cached --quiet; then echo "nothing to update"; exit 0; fi
+          git commit -m "Update kit list"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push
