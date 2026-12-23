@@ -33,10 +33,6 @@
    "name": "Chevrolet"
   },
   {
-   "id": "fan-chevrolet",
-   "name": "Fan-Chevrolet"
-  },
-  {
    "id": "fan-dark",
    "name": "Fan-Dark"
   },
@@ -75,6 +71,10 @@
   {
    "id": "vodafone",
    "name": "Vodafone"
+  },
+  {
+   "id": "kit3",
+   "name": "Kit3"
   }
  ]
 }
