@@ -83,6 +83,14 @@
   {
    "id": "aig-2008",
    "name": "Aig 2008"
+  },
+  {
+   "id": "R-MiM-Kit-ACM",
+   "name": "R Mim Kit Acm"
+  },
+  {
+   "id": "r-mim-kit-aig09",
+   "name": "R Mim Kit Aig09"
   }
  ]
 }
