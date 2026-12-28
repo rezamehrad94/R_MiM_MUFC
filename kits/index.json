@@ -99,6 +99,10 @@
   {
    "id": "R-MiM-Kit-ACM",
    "name": "R Mim Kit Acm"
+  },
+  {
+   "id": "R-MiM-RR",
+   "name": "R Mim Rr"
   }
  ]
 }
